@@ -3,196 +3,113 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Muhammad Aliza</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous" />
+    <title>Muhammad Aliza Mudrikah | Data Analyst</title>
+    <meta name="description" content="Physics graduate and first-author Q1 researcher who turns messy data into clear business insights with SQL, Python, Excel, and statistics." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>
+      try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+    </script>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
   </head>
   <body>
-    <!-- Navbar Awal -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm fixed-top">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">Zaalmuh</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-          <div class="navbar-nav ms-auto">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
-            <a class="nav-link" href="#abouttext">About</a>
-            <a class="nav-link" href="#projectstext">Interests</a>
-            <!-- <a class="nav-link" href="#contact">Contact Me</a> -->
-          </div>
-        </div>
+    <nav>
+      <div class="wrap">
+        <a class="brand" href="#">Zaalmuh</a>
+        <ul>
+          <li class="hide-sm"><a href="#about">About</a></li>
+          <li class="hide-sm"><a href="#publication">Publication</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li class="hide-sm"><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button id="theme-toggle" type="button" aria-label="Toggle color theme"></button></li>
+        </ul>
       </div>
     </nav>
-    <!-- Navbar Akhir -->
-    <!-- Jumbotron -->
-    <section class="jumbotron text-center text-light pad">
-      <img src="img-profile.jpg" alt="" srcset="" width="200px" class="rounded-circle" />
-      <h1 class="display-4"><span class="name1">Muhammad</span> <span class="name2">Aliza</span> <span class="name3">Mudrikah</span></h1>
-      <p>Student | Writer</p>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#fff"
-          fill-opacity="1"
-          d="M0,160L48,154.7C96,149,192,139,288,128C384,117,480,107,576,117.3C672,128,768,160,864,181.3C960,203,1056,213,1152,192C1248,171,1344,117,1392,90.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
-        ></path>
-      </svg>
-    </section>
-    <!-- Akhir Jumbotron -->
-    <!-- About -->
-    <section class="about" id="about">
-      <div class="container text-center">
-        <div class="row text-center">
-          <div class="col">
-            <h2 id="abouttext" class="pad">About Me</h2>
-          </div>
-        </div>
-        <div class="row text-center justify-content-center fs-5">
-          <div class="col-md-5 mb-3">
-            <p>Hello Guys, I'm Aliza, a physics student in University Indonesia. I'm writer too in some media, like medium and blogspot. find me on my social media(s) below</p>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <!-- <div class="col-1 icon">
-            
-          </div> -->
-          <div class="col-1 icon">
-            <a href="https://www.instagram.com/zaalmuh/">
-              <i class="fa-brands fa-instagram fa-lg"></i>
-            </a>
-          </div>
-          <div class="col-1 icon">
-            <a href="https://twitter.com/zaa_alli">
-              <i class="fa-brands fa-twitter fa-lg"></i>
-            </a>
-          </div>
-          <div class="col-1 icon">
-            <a href="https://www.linkedin.com/in/muhammad-aliza-mudrikah-0535681bb/">
-              <i class="fa-brands fa-linkedin fa-lg"></i>
-            </a>
-          </div>
-        </div>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Data Analyst</p>
+        <h1>Muhammad Aliza Mudrikah</h1>
+        <p class="lead">Physics graduate and first-author Q1 researcher who turns messy data into clear business insights with SQL, Python, Excel, and statistics, from data cleaning and EDA to dashboards and reports.</p>
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn ghost" href="https://github.com/zaalmuh">GitHub</a>
       </div>
-    </section>
-    <!-- Akhir About -->
-    <!-- Card -->
-    <section class="projects text-center" id="projects">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#ffffff"
-          fill-opacity="1"
-          d="M0,192L48,208C96,224,192,256,288,234.7C384,213,480,139,576,101.3C672,64,768,64,864,85.3C960,107,1056,149,1152,138.7C1248,128,1344,64,1392,32L1440,0L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"
-        ></path>
-      </svg>
-      <div class="container">
-        <div class="row text-center mb-3">
-          <div class="col">
-            <h2 id="projectstext" class="pad">My Interests</h2>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" class="card-img-top" alt="..." />
-              <div class="card-body text-center">
-                <h5 class="card-title">Programming Projects</h5>
-                <p class="card-text">I'm kind of newbie programmer. My interest in Web Development. So I can use HTML, CSS, and Javascript and some of it's framework. Find me on Github</p>
-                <div class="row d-flex justify-content-center">
-                  <a href="https://github.com/zaalmuh"><i class="fa-brands fa-github fa-lg"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="https://images.unsplash.com/photo-1471666875520-c75081f42081?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=972&q=80" class="card-img-top" alt="..." />
-              <div class="card-body text-center">
-                <h5 class="card-title">Physics</h5>
-                <p class="card-text">I'm currently in my 3rd year at University Indonesia studying in Physics major. I'm about to do a research about Medical Physics and Biophysics. Check My Faculty Profile</p>
-                <div class="row d-flex justify-content-center">
-                  <a href="https://physics.ui.ac.id"><i class="fa-solid fa-graduation-cap fa-lg d-inline"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1973&q=80" class="card-img-top" alt="..." />
-              <div class="card-body">
-                <h5 class="card-title">Writing</h5>
-                <p class="card-text">I'm writing in Blogspot and Medium. Recently I write about book review and poetry that I made. Find Me on Blogspot and Medium.</p>
-                <div class="row d-flex justify-content-center">
-                  <div class="col-6">
-                    <a href="https://zaalmuhammad.blogspot.com/">
-                      <i class="fa-brands fa-blogger fa-lg"></i>
-                    </a>
-                  </div>
-                  <div class="col-6">
-                    <a href="https://zaalmuh.medium.com">
-                      <i class="fa-brands fa-medium fa-lg"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
+    </header>
+    <main>
+      <section class="block" id="about">
+        <div class="wrap">
+          <h2>About</h2>
+          <div class="about">
+            <img src="img-profile.jpg" alt="Portrait of Muhammad Aliza Mudrikah" />
+            <div>
+              <p>I graduated in Physics from Universitas Indonesia in August 2025. My thesis became a <strong>first-author paper in a Q1 journal</strong>, using deep learning and statistics to study how lesion features affect segmentation quality in breast ultrasound.</p>
+              <p>I enjoy turning raw, messy data into answers people can act on, from cleaning and exploring the data to building the dashboard or report that explains it.</p>
+              <p>I also write book reviews and poetry on <a href="https://zaalmuh.medium.com">Medium</a> and <a href="https://zaalmuhammad.blogspot.com/">Blogspot</a>.</p>
             </div>
           </div>
         </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#fff"
-          fill-opacity="1"
-          d="M0,96L48,106.7C96,117,192,139,288,160C384,181,480,203,576,186.7C672,171,768,117,864,106.7C960,96,1056,128,1152,144C1248,160,1344,160,1392,160L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
-        ></path>
-      </svg>
-    </section>
-    <!-- Akhir Card -->
-    <!-- Form Contact Me -->
-    <!-- <section id="contact">
-      <div class="container">
-        <div class="row text-center">
-          <div class="col">
-            <h2>Contact Me</h2>
+      </section>
+      <section class="block" id="publication">
+        <div class="wrap">
+          <h2>Publication</h2>
+          <article class="card pub">
+            <h3>Quantifying how lesion texture and shape influence deep learning segmentation in breast ultrasound</h3>
+            <p class="meta">Muhammad Aliza Mudrikah, Siti Julia, Zahra Azizah, Syahril Siregar. <em>Biomedical Signal Processing and Control</em>, vol. 125, article 110788, 2026.</p>
+            <a href="https://doi.org/10.1016/j.bspc.2026.110788">doi.org/10.1016/j.bspc.2026.110788 →</a>
+          </article>
+        </div>
+      </section>
+      <section class="block" id="projects">
+        <div class="wrap">
+          <h2>Projects</h2>
+          <div class="grid">
+        <article class="card">
+          <h3>Breast ultrasound segmentation</h3>
+          <p>Built and compared U-Net, U-Net++ and ResNet34-U-Net for lesion segmentation. The best model reached a Dice score of 88.70% on an external test set, benchmarked across 10 configurations with 5-fold cross-validation on 3 public datasets.</p>
+          <div class="tags"><span>Python</span><span>TensorFlow</span><span>Deep learning</span></div>
+          <a href="https://github.com/zaalmuh/unet-thesis">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Cervical cancer and socioeconomic factors</h3>
+          <p>Compiled a 113-country dataset from 7+ public sources (GLOBOCAN, World Bank, FAO). PCA and ANOVA showed fertility rate and GDP per capita as the strongest correlates of cervical cancer incidence (F = 45.5 and 40.9, p &lt; 1e-8).</p>
+          <div class="tags"><span>Python</span><span>PCA</span><span>ANOVA</span><span>EDA</span></div>
+          <a href="https://github.com/zaalmuh/prl-analysis">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Research paper Q&amp;A with RAG</h3>
+          <p>Streamlit app that answers questions about research papers, with arXiv retrieval, ChromaDB, sentence-transformers and switchable LLM backends (Gemini, Llama 3 70B, Zephyr 7B).</p>
+          <div class="tags"><span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Streamlit</span></div>
+          <a href="https://github.com/zaalmuh/project-llm-rag">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Fiskom: numerical methods library</h3>
+          <p>Open-source Python library of 17 numerical algorithms (root finding, integration, ODEs, interpolation) with OOP design, plots and pytest tests, built for computational physics students.</p>
+          <div class="tags"><span>Python</span><span>NumPy</span><span>Matplotlib</span><span>pytest</span></div>
+          <a href="https://github.com/zaalmuh/fiskom">View on GitHub →</a>
+        </article>
           </div>
         </div>
-        <div class="row justify-content-center">
-          <div class="col-md-6">
-            <div class="mb-3">
-              <label for="exampleFormControlInput1" class="form-label">Name</label>
-              <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Name" />
-            </div>
-            <div class="mb-3">
-              <label for="exampleFormControlInput1" class="form-label">Email address</label>
-              <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com" />
-            </div>
-            <div class="mb-3">
-              <label for="exampleFormControlTextarea1" class="form-label">Message</label>
-              <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="Write your message..."></textarea>
-            </div>
-            <div class="text-center">
-              <div class="btn btn-primary">Submit</div>
-            </div>
-          </div>
+      </section>
+      <section class="block skills" id="skills">
+        <div class="wrap">
+          <h2>Skills</h2>
+          <span>SQL</span><span>Python</span><span>Excel</span><span>Statistics</span><span>EDA</span><span>Data cleaning</span><span>Dashboards</span><span>TensorFlow</span><span>scikit-learn</span>
         </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#0d6efd"
-          fill-opacity="1"
-          d="M0,0L48,53.3C96,107,192,213,288,234.7C384,256,480,192,576,154.7C672,117,768,107,864,133.3C960,160,1056,224,1152,234.7C1248,245,1344,203,1392,181.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
-        ></path>
-      </svg>
-    </section> -->
-    <!-- Akhir Form -->
-    <!-- Footer -->
-    <footer class="text-dark text-center p-3">
-      <p>Created by <a href="#" class="text-dark fw-bold">Muhammad Aliza</a></p>
+      </section>
+      <section class="block" id="contact">
+        <div class="wrap">
+          <h2>Contact</h2>
+          <p>Open to data analyst roles. Reach me at <a href="mailto:alzzamuhammad77@gmail.com">alzzamuhammad77@gmail.com</a>.</p>
+          <a class="btn primary" href="mailto:alzzamuhammad77@gmail.com">Email me</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/muhammad-aliza/">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/zaalmuh">GitHub</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">© 2026 Muhammad Aliza Mudrikah</div>
     </footer>
-    <!-- Akhir Footer -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
-    <script src="https://kit.fontawesome.com/81cd10e7dc.js" crossorigin="anonymous"></script>
     <script src="script.js"></script>
   </body>
 </html>

@@ -1,23 +1,26 @@
-const name1 = document.querySelector('.name1');
-const name2 = document.querySelector('.name2');
-const name3 = document.querySelector('.name3');
-
-name1.addEventListener('mouseenter', () => {
-  name1.style.color = '#ffff00';
-  name1.addEventListener('mouseleave', () => {
-    name1.style.color = 'white';
-  });
-});
-
-name2.addEventListener('mouseenter', () => {
-  name2.style.color = '#ffff00';
-  name2.addEventListener('mouseleave', () => {
-    name2.style.color = 'white';
-  });
-});
-name3.addEventListener('mouseenter', () => {
-  name3.style.color = '#ffff00';
-  name3.addEventListener('mouseleave', () => {
-    name3.style.color = 'white';
-  });
-});
+// Theme: follow the device by default; the toggle saves a manual choice in this browser.
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('theme-toggle');
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function current() {
+    return root.getAttribute('data-theme') || (mq.matches ? 'dark' : 'light');
+  }
+  function paint() {
+    if (btn) {
+      var dark = current() === 'dark';
+      btn.textContent = dark ? '☀' : '☾';
+      btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+  }
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      paint();
+    });
+  }
+  mq.addEventListener('change', paint);
+  paint();
+})();
